@@ -1,0 +1,4 @@
+# FlashAttention-3 (Hopper) for the 2-bit QAT fast path (quantkit/packed_sdpa.py, SN56_QAT_FA3; quantkit/cli.py FIXED_FAST).
+# The prebuilt abi3 wheel PyTorch CI publishes (the one every FA3 lab image used, /opt/sn56-fa3, 12-11); hash-pinned.
+# Installed with --no-deps into the trainer's own python (torch 2.11); without it packed_sdpa falls back to PyTorch varlen.
+flash-attn-3 @ https://s3.amazonaws.com/ossci-linux/wheels/flash_attn_3-3.0.0b1-cp39-abi3-linux_x86_64.whl --hash=sha256:6f6623311a6a06f26462d76343c8df43e3efcd3ebdfafde19ad42e972c01aa31
